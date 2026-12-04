@@ -1,0 +1,17 @@
+
+
+{
+  "name": "telegram-ai-image-generator-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "grammy": "^1.36.1"
+  }
+}
